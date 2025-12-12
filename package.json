@@ -1,0 +1,14 @@
+{
+  "name": "basenko-assessment",
+  "version": "1.0.0",
+  "description": "Анализ двумерного массива со случайными числами",
+  "main": "solution.js",
+  "type": "module",
+  "scripts": {
+    "start": "node solution.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
